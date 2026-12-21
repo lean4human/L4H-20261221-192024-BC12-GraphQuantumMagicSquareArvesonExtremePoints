@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "efe2ce9fbdd6fd5af7a500afbb63548af0aa8d3bdd2962debc013b4da3703681",
-      "source": {
-        "revision": "379572da2ab30b25fead1fc13a67dab8d8ffb771",
-        "path": "README.md",
-        "sha256": "c497444213cea229759265ca5c44f5badc40f5e1569de7311f5ee8c1df1b5a55",
-        "authors": [
-          "Francesca La Piana"
-        ],
-        "locator": "Section Four, subsection Two, pages twenty and twenty-one",
-        "prior_credit": "Francesca La Piana poses the classification question. Definition Two dot Nine gives the dilation convention. Corollary Three dot Twelve proves extremality for graph quantum permutation matrices. The present formulation specifies a linear test for the full family."
-      },
       "reading": {
         "en": {
           "statement": "Characterize the full family of Arveson extreme points of graph quantum magic squares. For every finite simple graph $\\Gamma$, every internal size $s\\ge 1$, and every $X\\in\\mathcal M_s^{(\\Gamma)}$, establish that $X$ is Arveson extreme if and only if the following homogeneous linear system in the vectors $\\beta_{ij}\\in\\mathbb C^s$ has only the zero solution.\n\n$$\n\\beta_{ij}\\in\\operatorname{im}X_{ij},\\qquad\n\\sum_{k\\in V}\\beta_{ik}=0,\\qquad\n\\sum_{k\\in V}\\beta_{kj}=0,\\qquad\n\\sum_{k\\sim j}\\beta_{ik}=\\sum_{k\\sim i}\\beta_{kj}\n\\qquad(i,j\\in V).\n$$",
@@ -35,7 +23,43 @@
           "title": "图量子幻方的 Arveson 极点分类",
           "value": "利用图的邻接关系与各块的像空间，通过有限线性方程判定每个内部阶数的 Arveson 极点。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Size zero is excluded. An all-identity array on two vertices fails the required row sums even for the empty graph.",
+        "correspondence": {
+          "conclusion": "Vanishing of all upper off-diagonal dilation blocks is equivalent to uniqueness of zero for the four homogeneous vector constraints.",
+          "correspondence": "Every finite simple graph with decidable adjacency, positive matrix size and every graph quantum magic square at that level. The equivalence requires X itself to satisfy all graph magic conditions. Only admissible dilations with that exact upper corner are tested.",
+          "definitions": "The Hermitian and quadratic-form conditions express block positivity. Identity sums and neighborhood sums implement the graph constraints.",
+          "hypotheses": "The equivalence requires X itself to satisfy all graph magic conditions. Only admissible dilations with that exact upper corner are tested.",
+          "reviewer": "site-review-6QfGo9mXHp_Yeb8vIOkmYVwBleKNOtiiFSYbWKJy8zs",
+          "scope": "La Piana asks for the whole family in Section 4.2. The linear test is the proposed characterization, beyond the permutation examples.",
+          "source_statement": "Characterize the full family of Arveson extreme points of graph quantum magic squares. For every finite simple graph $\\Gamma$, every internal size $s\\ge 1$, and every $X\\in\\mathcal M_s^{(\\Gamma)}$, establish that $X$ is Arveson extreme if and only if the following homogeneous linear system in the vectors $\\beta_{ij}\\in\\mathbb C^s$ has only the zero solution.\n\n$$\n\\beta_{ij}\\in\\operatorname{im}X_{ij},\\qquad\n\\sum_{k\\in V}\\beta_{ik}=0,\\qquad\n\\sum_{k\\in V}\\beta_{kj}=0,\\qquad\n\\sum_{k\\sim j}\\beta_{ik}=\\sum_{k\\sim i}\\beta_{kj}\n\\qquad(i,j\\in V).\n$$"
+        },
+        "dependencies": "Complex matrices, finite sums and simple graphs are standard Mathlib objects. Image membership uses an explicit vector preimage.",
+        "domains": "Every finite simple graph with decidable adjacency, positive matrix size and every graph quantum magic square at that level.",
+        "evidence": {
+          "audit_sha256": "97ac17cc00b3fb0c07b1fb2d2a8d064000864aefdfd51438792c09c741d587ba",
+          "owner_pull_request": 1,
+          "proposal_sha256": "1a17572454a16cff0f065b7b1d3c79189c604e34df7cbda41994f9678b70219e"
+        },
+        "nonvacuity": "A singleton graph at size one with its only block the identity satisfies positivity, normalization and both empty neighbor sums.",
+        "preparer": "site-publication-379572da2ab30b25fead1fc13a67dab8d8ffb771",
+        "reviewer": "site-review-6QfGo9mXHp_Yeb8vIOkmYVwBleKNOtiiFSYbWKJy8zs",
+        "source_sha256": "c497444213cea229759265ca5c44f5badc40f5e1569de7311f5ee8c1df1b5a55",
+        "target_digest": "efe2ce9fbdd6fd5af7a500afbb63548af0aa8d3bdd2962debc013b4da3703681"
+      },
+      "source": {
+        "authors": [
+          "Francesca La Piana"
+        ],
+        "locator": "Section Four, subsection Two, pages twenty and twenty-one",
+        "path": "README.md",
+        "prior_credit": "Francesca La Piana poses the classification question. Definition Two dot Nine gives the dilation convention. Corollary Three dot Twelve proves extremality for graph quantum permutation matrices. The present formulation specifies a linear test for the full family.",
+        "revision": "379572da2ab30b25fead1fc13a67dab8d8ffb771",
+        "sha256": "c497444213cea229759265ca5c44f5badc40f5e1569de7311f5ee8c1df1b5a55"
+      },
+      "state": "ready",
+      "target_digest": "efe2ce9fbdd6fd5af7a500afbb63548af0aa8d3bdd2962debc013b4da3703681"
     }
   }
 }
