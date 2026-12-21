@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-192024-BC12-GraphQuantumMagicSquareArvesonExtremePoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "efe2ce9fbdd6fd5af7a500afbb63548af0aa8d3bdd2962debc013b4da3703681",
+      "source": {
+        "revision": "379572da2ab30b25fead1fc13a67dab8d8ffb771",
+        "path": "README.md",
+        "sha256": "c497444213cea229759265ca5c44f5badc40f5e1569de7311f5ee8c1df1b5a55",
+        "authors": [
+          "Francesca La Piana"
+        ],
+        "locator": "Section Four, subsection Two, pages twenty and twenty-one",
+        "prior_credit": "Francesca La Piana poses the classification question. Definition Two dot Nine gives the dilation convention. Corollary Three dot Twelve proves extremality for graph quantum permutation matrices. The present formulation specifies a linear test for the full family."
+      },
+      "reading": {
+        "en": {
+          "statement": "Characterize the full family of Arveson extreme points of graph quantum magic squares. For every finite simple graph $\\Gamma$, every internal size $s\\ge 1$, and every $X\\in\\mathcal M_s^{(\\Gamma)}$, establish that $X$ is Arveson extreme if and only if the following homogeneous linear system in the vectors $\\beta_{ij}\\in\\mathbb C^s$ has only the zero solution.\n\n$$\n\\beta_{ij}\\in\\operatorname{im}X_{ij},\\qquad\n\\sum_{k\\in V}\\beta_{ik}=0,\\qquad\n\\sum_{k\\in V}\\beta_{kj}=0,\\qquad\n\\sum_{k\\sim j}\\beta_{ik}=\\sum_{k\\sim i}\\beta_{kj}\n\\qquad(i,j\\in V).\n$$",
+          "title": "Arveson extreme points of graph quantum magic squares",
+          "value": "A linear test using the adjacency relation and the images of the blocks identifies Arveson extreme points at every internal size."
+        },
+        "zh": {
+          "statement": "刻画图量子幻方的整个 Arveson 极点族。证明对每个有限简单图 $\\Gamma$、每个内部阶数 $s\\ge 1$ 和每个 $X\\in\\mathcal M_s^{(\\Gamma)}$，$X$ 是 Arveson 极点，当且仅当下列关于向量 $\\beta_{ij}\\in\\mathbb C^s$ 的齐次线性系统只有零解。\n\n$$\n\\beta_{ij}\\in\\operatorname{im}X_{ij},\\qquad\n\\sum_{k\\in V}\\beta_{ik}=0,\\qquad\n\\sum_{k\\in V}\\beta_{kj}=0,\\qquad\n\\sum_{k\\sim j}\\beta_{ik}=\\sum_{k\\sim i}\\beta_{kj}\n\\qquad(i,j\\in V).\n$$",
+          "title": "图量子幻方的 Arveson 极点分类",
+          "value": "利用图的邻接关系与各块的像空间，通过有限线性方程判定每个内部阶数的 Arveson 极点。"
+        }
+      }
+    }
+  }
 }
