@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Size zero is excluded. An all-identity array on two vertices fails the required row sums even for the empty graph.",
+      "clause": "scope",
+      "conclusion": "Vanishing of all upper off-diagonal dilation blocks is equivalent to uniqueness of zero for the four homogeneous vector constraints.",
+      "definitions": "The Hermitian and quadratic-form conditions express block positivity. Identity sums and neighborhood sums implement the graph constraints.",
+      "dependencies": "Complex matrices, finite sums and simple graphs are standard Mathlib objects. Image membership uses an explicit vector preimage.",
+      "hypotheses": "The equivalence requires X itself to satisfy all graph magic conditions. Only admissible dilations with that exact upper corner are tested.",
+      "nonvacuity": "A singleton graph at size one with its only block the identity satisfies positivity, normalization and both empty neighbor sums.",
+      "quantifiers": "Every finite simple graph with decidable adjacency, positive matrix size and every graph quantum magic square at that level.",
+      "scope_and_credit": "La Piana asks for the whole family in Section 4.2. The linear test is the proposed characterization, beyond the permutation examples.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "1a17572454a16cff0f065b7b1d3c79189c604e34df7cbda41994f9678b70219e",
+  "repository": "lean4human/L4H-20261221-192024-BC12-GraphQuantumMagicSquareArvesonExtremePoints",
+  "reviewer_operation": "site-review-6QfGo9mXHp_Yeb8vIOkmYVwBleKNOtiiFSYbWKJy8zs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "La Piana asks for the whole family in Section 4.2. The linear test is the proposed characterization, beyond the permutation examples. Every finite simple graph with decidable adjacency, positive matrix size and every graph quantum magic square at that level. Vanishing of all upper off-diagonal dilation blocks is equivalent to uniqueness of zero for the four homogeneous vector constraints. Size zero is excluded. An all-identity array on two vertices fails the required row sums even for the empty graph.",
+  "source_digest": "c497444213cea229759265ca5c44f5badc40f5e1569de7311f5ee8c1df1b5a55",
+  "target_id": "proposition"
+}
